@@ -1,5 +1,5 @@
 # My library
-Каталог для книг
+Каталог для книг с функцией поиска и получения информации
 
 [О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/О-проекте)
 
