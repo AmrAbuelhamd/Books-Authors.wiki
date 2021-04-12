@@ -13,4 +13,4 @@
 
 [Диаграммы](https://github.com/AmrAbuelhamd/my-library-/wiki/Diagrams)
 
-[Артефакты]
+[Артефакты](https://github.com/AmrAbuelhamd/my-library-/wiki/Артефакты)
