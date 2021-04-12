@@ -1,5 +1,5 @@
 # Project name
-Краткое описание
+Каталог для книг
 
 [О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/About-Project)
 
