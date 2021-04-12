@@ -1,7 +1,7 @@
 # My library
 Каталог для книг
 
-[О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/About-Project)
+[О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/О-проекте)
 
 [Основные Функции](https://github.com/AmrAbuelhamd/my-library-/wiki/Main-Functions)
 
