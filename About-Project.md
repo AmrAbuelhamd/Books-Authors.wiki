@@ -1,1 +1,1 @@
-details
+ nice project
