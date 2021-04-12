@@ -9,6 +9,6 @@
 
 [Screenshots](https://github.com/AmrAbuelhamd/my-library-/wiki/ScreenShots)
 
-[Используемые технологии](https://github.com/AmrAbuelhamd/my-library-/wiki/Used-Tech) 
+[Используемые технологии](https://github.com/AmrAbuelhamd/my-library-/wiki/Используемы-технологии) 
 
 [Диаграммы](https://github.com/AmrAbuelhamd/my-library-/wiki/Diagrams)
