@@ -5,6 +5,8 @@
 
 [Основные Функции](https://github.com/AmrAbuelhamd/my-library-/wiki/Main-Functions)
 
+[Требования](https://github.com/AmrAbuelhamd/my-library-/wiki/Требования)
+
 [Screenshots](https://github.com/AmrAbuelhamd/my-library-/wiki/ScreenShots)
 
 [Используемые технологии](https://github.com/AmrAbuelhamd/my-library-/wiki/Used-Tech) 
