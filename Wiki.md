@@ -3,7 +3,7 @@
 
 [О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/О-проекте)
 
-[Основные Функции](https://github.com/AmrAbuelhamd/my-library-/wiki/Main-Functions)
+[Основные Функции](https://github.com/AmrAbuelhamd/my-library-/wiki/Основные-функции)
 
 [Требования](https://github.com/AmrAbuelhamd/my-library-/wiki/Требования)
 
