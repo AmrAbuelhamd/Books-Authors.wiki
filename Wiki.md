@@ -1,4 +1,4 @@
-# Project name
+# My library
 Каталог для книг
 
 [О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/About-Project)
