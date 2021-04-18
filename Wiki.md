@@ -1,8 +1,7 @@
 # My library
 
-[О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/О-проекте)
 
-[Основные Функции](https://github.com/AmrAbuelhamd/my-library-/wiki/Основные-функции)
+[О проекте](https://github.com/AmrAbuelhamd/my-library-/wiki/О-проекте)
 
 [Требования](https://github.com/AmrAbuelhamd/my-library-/wiki/Требования)
 
