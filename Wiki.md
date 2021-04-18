@@ -7,7 +7,7 @@
 
 [Требования](https://github.com/AmrAbuelhamd/my-library-/wiki/Требования)
 
-[Макет](https://github.com/AmrAbuelhamd/my-library-/wiki/Layout)
+[Макет](https://github.com/AmrAbuelhamd/my-library-/wiki/Макет)
 
 [Используемые технологии](https://github.com/AmrAbuelhamd/my-library-/wiki/Используемы-технологии) 
 
